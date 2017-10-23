@@ -1,0 +1,1 @@
+Expense tracker is an Android Application which helps user get a realtime analysis of their expenditure.
